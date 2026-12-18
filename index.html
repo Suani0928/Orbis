@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="assets/orbis-symbol.svg"/><title>Orbis · Unity in complexity.</title>
+<link rel="stylesheet" href="assets/style.css">
+<div class="top"><nav><a class="logo" href="#" aria-label="Orbis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 48" role="img" aria-label="Orbis"><svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+<circle cx="24" cy="24" r="17.5" stroke="#252324" stroke-width="3.4"/>
+<path d="M10 34.5 24 13 38 34.5Z" stroke="#252324" stroke-width="2.3" stroke-linejoin="round"/>
+<ellipse cx="24" cy="24" rx="25" ry="7.7" transform="rotate(-35 24 24)" stroke="#a31322" stroke-width="2.7"/>
+<g fill="#a31322" stroke="white" stroke-width="1"><circle cx="10" cy="34.5" r="3.3"/><circle cx="38" cy="34.5" r="3.3"/><circle cx="24" cy="13" r="3.3"/></g></svg><g fill="#232122" font-family="Palatino,Palatino Linotype,serif"><text x="45" y="41" font-size="30">R</text><text x="65" y="37" font-size="40">B</text><text x="91" y="27" font-size="29" fill="#a31322">I</text><text x="103" y="37" font-size="40">S</text></g></svg></a><a href="#network" class="atlas">学科图谱</a><a href="#browse">浏览讨论</a><button onclick="filterBy(1)">工程与应用</button><button onclick="filterBy(2)">基础理论</button><button onclick="about()">关于</button><button class="pill" onclick="compose()">＋ 发帖</button></nav></div>
+<header><main><div class="copy"><h1 lang="en">Unity in <em>complexity.</em></h1><p>在复杂之中寻找统一。</p></div>
+<div class="sculpt"><img alt="深红色曲面交织成无穷符号" src="assets/infinity.png"></div>
+<a class="explore" href="#areas">探索研究方向 <span>↓</span></a></main></header>
+<div id="areas">
+<button class="area" onclick="filterBy(2)"><canvas aria-hidden="true"></canvas><strong>Programs</strong><b>基础理论</b><span>提出猜想，构建统一的理论框架。</span><em>浏览理论构想　›</em></button>
+<button class="area" onclick="filterBy(1)"><canvas aria-hidden="true"></canvas><strong>Problems</strong><b>工程与应用</b><span>从具体难题出发，寻找数学解法。</span><em>浏览工程问题　›</em></button></div>
+<section id="network">
+<div class="bar"><h2>学科图谱</h2><div class="navigator"><button id="prevNode" aria-label="返回上个节点">←</button><select id="subject" aria-label="选择学科"></select><button id="homeNode">回到傅里叶分析</button></div></div>
+<div class="networkCard"><div class="chart"><div id="plot"></div><div class="guide">点选节点查看关联　·　拖动节点或画布</div></div><div id="explain" aria-live="polite"></div></div>
+</section><section id="browse"><div class="bar"><h2>浏览讨论</h2><input type="search" placeholder="搜索帖子、学科或分类代码" aria-label="搜索" id="query"></div><div class="tabs" id="tabs"></div><div class="library"><div id="catalog"></div><div class="results"><div class="countBar"><b id="resultCount"></b><button id="clearCat" onclick="category='';render()">清除学科筛选 ×</button></div><div id="list"></div></div></div><footer>Orbis　·　交互原型　 /　预置内容均为示例。新增内容仅保存在此浏览器。</footer></section>
+<dialog id="modal"><button id="close" aria-label="关闭" onclick="modal.close()">×</button><div id="body"></div></dialog>
+<script src="vendor/markdown-it.min.js"></script>
+<script src="assets/app.js"></script>
+</html>
